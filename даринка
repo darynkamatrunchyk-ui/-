@@ -1,0 +1,32 @@
+age_num = 17
+mass = 8.3
+nickname = 'daryna'
+collection = [1, 2, 3, 4]
+latest = (False,)
+value_set = {15,30}
+counter = 14
+time_span = (1, 19)
+marker = {'2': 'Lick'}
+section = 18
+
+print(type(age_num))
+print(type(mass))
+print(type(nickname))
+print(type(collection))
+print(type(latest))
+print(type(value_set))
+print(type(counter))
+print(type(time_span))
+print(type(marker))
+print(type(section))
+
+print(age_num)
+print(mass)
+print(nickname)
+print(collection)
+print(latest)
+print(value_set)
+print(counter)
+print(time_span)
+print(marker)
+print(section)
